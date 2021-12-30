@@ -1,7 +1,7 @@
 # Table of contents
-- [Introduction](https://github.com/SMAT-Lab/Scalpel/wiki/introduction)
-  * [Setting up Scalpel](https://github.com/SMAT-Lab/Scalpel/wiki/introduction#setting-up-scalpel)
-  * [Roadmap](https://github.com/SMAT-Lab/Scalpel/wiki/introduction#roadmap)
+- [Introduction](https://github.com/SMAT-Lab/Scalpel/wiki/Static-Anaysis-for-Python-Programs)
+  * [Setting up Scalpel](https://github.com/SMAT-Lab/Scalpel/wiki/Static-Anaysis-for-Python-Programs#setting-up-scalpel)
+  * [Roadmap](https://github.com/SMAT-Lab/Scalpel/wiki/Static-Anaysis-for-Python-Programs#roadmap)
 - [Core Utilities of Scalpel](https://github.com/SMAT-Lab/Scalpel/wiki/core-modules)
   * [Call Graph](https://github.com/SMAT-Lab/Scalpel/wiki/call-graph)
   * [Control Flow Graph](https://github.com/SMAT-Lab/Scalpel/wiki/control-flow-graph)
