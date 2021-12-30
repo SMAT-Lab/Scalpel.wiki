@@ -1,6 +1,5 @@
 
-## Core Utilities of Scalpel
-The core level modules of Scapel operates on the scope of single procedure (intra-procedural)
+The core level modules of Scalpel operates on the scope of single procedure (intra-procedural)
 
 - [Call Graph](call-graph.md)
 - [Control Flow Graph](control-flow-graph.md)
