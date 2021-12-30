@@ -1,5 +1,4 @@
 
-## SSA & Constant Propagation
 
 Static Single Assignment (SSA) is a technique of IR in the compiling thoery, it also shows great benefits to static anaysis tasks such as constant propagation, dead code elimination and etc.
 
