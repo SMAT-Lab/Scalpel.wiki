@@ -56,7 +56,7 @@ The tutorial code can be found here:\
 [Please refer to the API documentation](https://smat-lab.github.io/scalpel/call_graph.html)
 
 
-### Reference
+### References
 1. [Call Graph Concepts](https://en.wikipedia.org/wiki/Call_graph)
 2. [PyCG: Practical Call Graph Generation in Python. In 43rd International Conference on Software Engineering, 2021](https://vitsalis.com/papers/pycg.pdf). 
 3. [The pycg library ](https://pypi.org/project/pycg/)
