@@ -64,5 +64,5 @@ The tutorial code can be found here:\
 [Please refer to the API documenation](https://smat-lab.github.io/scalpel/import_graph.html)
 
 
-### Reference
+### References
 
