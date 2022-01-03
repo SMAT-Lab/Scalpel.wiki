@@ -105,7 +105,7 @@ The tutorial code can be found here:\
 ### APIs
 [Please refer to the API documentation](https://smat-lab.github.io/scalpel/cfg.html)
 
-### Reference
+### References
 1. [StaticCFG](https://github.com/coetaur0/staticfg).
 2. [ECE 5775 High-Level Digital Design Automation](https://www.csl.cornell.edu/courses/ece5775/pdf/lecture06.pdf), Cornell University
 3. [CS153: Compilers](https://groups.seas.harvard.edu/courses/cs153/2018fa/lectures/Lec17-CFG-dataflow.pdf), Harvard University
