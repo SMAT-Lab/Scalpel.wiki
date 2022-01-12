@@ -1,5 +1,3 @@
-
-## Rewriter
 The objective of  rewriting module of Scalple is to provide APIs that allow users to rewrite their code implenmentation. This can be
 for code desugaring (removing code sugar usages), testing and code instrumentation for various purpose. Code rewriting can bring great benefits such as API extraction and dynamic testing.
 
@@ -55,4 +53,4 @@ The tutorial code can be found here:\
 [Place Holder](placeholder.com)\
 [Place Holder](placeholder.com)
 
-### Reference
+### References
