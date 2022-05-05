@@ -37,11 +37,11 @@ To directly operates on the call graph, one can call `output`.
 ```python
 cg = cg_generator.output()
 ```
-`scalpel.call_graph.pycg` also provides a tool `formats.Simple()` to store the call graph results in the JSON format.For more functions, please refer to [PyCG](https://pypi.org/project/pycg/).
+`scalpel.call_graph.pycg` also provides a tool `formats.Simple()` to store the call graph results in the JSON format. For more functions, please refer to [PyCG](https://pypi.org/project/pycg/).
 ```python
 from scalpel.call_graph.pycg import formats
 import json 
-formatter = formats.Simple(cg)
+formatter = formats.Simple(cg_generator)
 with open("example_results.json", "w+") as f:
     f.write(json.dumps(formatter.generate()))
 ```
