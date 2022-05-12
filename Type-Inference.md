@@ -32,7 +32,7 @@ As shown in the output, the type of the function return value is also inferred, 
 
 \
 The tutorial code can be found here:\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Type Inference Example](../examples/type_infer_tutorial.py)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Type Inference Example](https://github.com/SMAT-Lab/Scalpel/blob/master/examples/type_infer_tutorial.py)
 
 ### APIs
 [Please refer to the API documentation](https://smat-lab.github.io/Scalpel/scalpel/typeinfer.html)
